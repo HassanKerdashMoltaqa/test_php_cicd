@@ -9,10 +9,10 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     env:
-      APP_DIR: /home/${{ secrets.CPANEL_USER }}/nodeapps/goldenlink_backend
+      APP_DIR: /home/${{ secrets.CPANEL_USER }}/public_html/backend  
       NODE_VER: 20
-      REPO_URL: https://github.com/MoltaqaBackend/golden_link_backend_nodejs.git
-      REPO_SLUG: MoltaqaBackend/golden_link_backend_nodejs.git
+      REPO_URL: https://github.com/HassanKerdashMoltaqa/test_php_cicd.git
+      REPO_SLUG: HassanKerdashMoltaqa/test_php_cicd.git
       GIT_TOKEN: ${{ secrets.GIT_TOKEN }}
 
     steps:
