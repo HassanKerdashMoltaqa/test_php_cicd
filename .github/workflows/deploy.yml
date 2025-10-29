@@ -50,7 +50,7 @@ jobs:
             # Activate cPanel Node environment if available
             source ~/nodevenv/"$APP_DIR"/${NODE_VER}/bin/activate 2>/dev/null || true
 
-            php arisan migrate 
+            php artisan migrate 
             php artisan key:generate
             php artisan optimize:clear
             composer update
